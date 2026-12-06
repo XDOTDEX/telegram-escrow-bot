@@ -23,8 +23,9 @@ Cancelled deals are refunded to the buyer automatically.
 | Chain | Asset |
 |---|---|
 | BNB Smart Chain | USDT (BEP20) |
+| Base | USDT |
 | TON | USDT (Jetton) |
-| Base | USDT — coming soon |
+| TRON | USDT (TRC20) |
 
 ## 💰 Fee
 
@@ -37,6 +38,7 @@ Deal prices are written in $ and **$ = 1 USDT, fixed for the whole deal** — no
 - 🖥️ **Mini App dashboard** — see your deals, live status and auto-release countdown
 - 📊 **My Deals** — every deal you joined or created, with payment status
 - 💸 **Pay again** — if you joined a deal but didn't pay yet, the Pay button stays in My Deals until the payment lands
+- 💳 **Pay with wallet (auto)** — one-tap payment from your connected wallet on every chain (BSC, Base, TON, TRON); the amount, escrow address and deal code are filled in for you — you just confirm in your wallet
 - 🛡️ **Dispute freeze** — a disputed deal is frozen for owner review
 - 👑 **Owner panel** — full deal management: refund to buyer / release to seller
 - 🎬 **Animated menus** — every screen has its own looping animation
