@@ -22,7 +22,6 @@
 | Bot | Link |
 |---|---|
 | **SafeDeal Escrow** | 👉 [@SafeDealEscrow1Bot](https://t.me/SafeDealEscrow1Bot) |
-| **Main Escrow Bot** | 👉 [@Textonlyxxxbot](https://t.me/Textonlyxxxbot) |
 
 Tap **Start** → **New Deal**, or **Join Deal** with a deal code. Your first deal takes less than a minute.
 
